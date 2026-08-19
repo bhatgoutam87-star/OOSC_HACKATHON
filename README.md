@@ -1,16 +1,1 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+ReliabilityOS — AI Agent Evaluation & Reliability Engine 🚀 Overview ReliabilityOS is an AI-powered platform designed to evaluate, test, and improve the reliability of autonomous AI agents before production deployment. It works like Continuous Integration (CI) for AI agents by automatically generating realistic and adversarial test scenarios, executing agents in a controlled sandbox, detecting failure modes, testing safety guardrails, and generating reliability reports. 🎯 Problem Statement Autonomous AI agents can fail through: Tool-call loops Hallucinated confidence Unsafe or destructive actions Silent goal drift Prompt injection Tool misuse Poor handling of ambiguous instructions ReliabilityOS helps identify these failures before they reach real users. ✨ Key Features 🤖 Agent Setup — Configure agent prompts, tools, versions, and domains. 🧪 Scenario Generator — Generates realistic and adversarial test cases. 🔒 Sandbox Execution — Runs controlled tests using mocked tools. 🔍 Failure Classifier — Categorizes and analyzes agent failures. ⚠️ Guardrail Tester — Tests destructive and irreversible actions. 📊 Reliability Scorecard — Measures reliability, safety, goal alignment, and tool performance. 📈 Regression Tracking — Compares different agent versions. 📄 Reliability Reports — Generates actionable testing results and recommendations. 🏗️ Architecture AI Agent ↓ Scenario Generator ↓ Sandbox Execution ↓ Trace & Replay ↓ Failure Classification ↓ Guardrail Testing ↓ Reliability Scorecard ↓ Reliability Report 🛠️ Technology Stack Prototype: HTML5, CSS3, JavaScript Planned Production Stack: React/Next.js, FastAPI, Docker, PostgreSQL, OpenTelemetry, GitHub Actions. ▶️ Run Locally No API key or installation is required. git clone cd ReliabilityOS_Prototype Then open index.html in any modern web browser. 🔮 Future Scope Real LLM-based scenario generation Docker-based agent sandboxing ML-based failure prediction Real-time trace visualization Multi-agent evaluation GitHub Actions CI/CD integration Automated regression testing 🏆 Hackathon Problem Statement 4 — AI Agent Evaluation and Reliability Engine Theme: Agent Infrastructure, Testing and Failure Prediction ReliabilityOS aims to make autonomous AI systems safer, measurable, testable, and production-ready through continuous automated evaluation.
